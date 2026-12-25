@@ -1,1 +1,19 @@
-Add-Type -AssemblyName System.Drawing; $b = New-Object System.Drawing.Bitmap(512,512); $g = [System.Drawing.Graphics]::FromImage($b); $g.Clear([System.Drawing.Color]::White); $g.DrawRectangle((New-Object System.Drawing.Pen([System.Drawing.Color]::FromArgb(30,30,30), 24)), 48, 48, 416, 416); $b.Save("C:\Users\王忠强\Desktop\reader\icon.png", [System.Drawing.Imaging.ImageFormat]::Png); $g.Dispose(); $b.Dispose()
+[svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#FFFFFF"/>
+  <rect x="88" y="108" width="336" height="316" rx="48" fill="#F2F2F7"/>
+  <path d="M88 156 C88 129.5 109.5 108 136 108 H376 C402.5 108 424 129.5 424 156 V196 H88 Z" fill="#5AA9FF"/>
+  <rect x="164" y="76" width="24" height="58" rx="12" fill="#FFFFFF" stroke="#5AA9FF" stroke-width="8"/>
+  <rect x="324" y="76" width="24" height="58" rx="12" fill="#FFFFFF" stroke="#5AA9FF" stroke-width="8"/>
+  <circle cx="164" cy="252" r="14" fill="#C7C7CC"/>
+  <circle cx="225" cy="252" r="14" fill="#C7C7CC"/>
+  <circle cx="287" cy="252" r="14" fill="#5AA9FF"/>
+  <circle cx="348" cy="252" r="14" fill="#C7C7CC"/>
+  <circle cx="164" cy="310" r="14" fill="#C7C7CC"/>
+  <circle cx="225" cy="310" r="14" fill="#C7C7CC"/>
+  <circle cx="287" cy="310" r="14" fill="#C7C7CC"/>
+  <circle cx="348" cy="310" r="14" fill="#C7C7CC"/>
+  <circle cx="164" cy="368" r="14" fill="#C7C7CC"/>
+  <circle cx="225" cy="368" r="14" fill="#C7C7CC"/>
+  <circle cx="287" cy="368" r="14" fill="#C7C7CC"/>
+  <circle cx="348" cy="368" r="14" fill="#E5E5EA"/>
+</svg]
